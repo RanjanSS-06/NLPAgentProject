@@ -1,0 +1,5 @@
+pydantic-ai-slim[groq,tavily]
+python-dotenv
+transformers
+torch
+streamlit
