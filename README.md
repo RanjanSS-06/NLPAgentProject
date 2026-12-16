@@ -46,4 +46,5 @@ streamlit run app.py
 
 ## Live app
 
-[Open the NLP Search Agent](https://nlpagentproject-jkguafd5bchgzilkvmokzv.streamlit.app/)
+[Open the NLP Search Agent](https://nlpagentproject-bvox7mdihjjsb99appsbrms.streamlit.app/)
+
