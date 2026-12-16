@@ -43,3 +43,7 @@ Run the app with:
 ```powershell
 streamlit run app.py
 ```
+
+## Live app
+
+[Open the NLP Search Agent](https://nlpagentproject-jkguafd5bchgzilkvmokzv.streamlit.app/)
